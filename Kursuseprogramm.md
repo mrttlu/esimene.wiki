@@ -26,7 +26,7 @@ Hinne moodustub üliõpilase poolt loodud projekti baasil:
 * „F” - puudulik 0 – 50%
 
 # Loengute sisu
-1. loeng
+## 1. loeng
 * Sissejuhatus ainesse
 * API
 * Github
@@ -37,19 +37,19 @@ Hinne moodustub üliõpilase poolt loodud projekti baasil:
 * JSON
 * Projekti tutvustus
 * Koodi kirjutamine
-2. loeng
+## 2. loeng
 * API struktuur
 * Moodulid
 * Controller
 * Service
-3. loeng
+## 3. loeng
 * Middleware
 * Autentimine, autoriseerimine
 * JSON Web Token
 * Bcrypt
-4. loeng
+## 4. loeng
 * Andmebaasiga liidestamine
-5. loeng
+## 5. loeng
 * Testimine
-6. loeng
+## 6. loeng
 * Eksam, projektide kaitsmine
