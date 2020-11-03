@@ -28,6 +28,7 @@ Hinne moodustub üliõpilase poolt loodud projekti baasil:
 # Loengute sisu
 1. loeng
   * Sissejuhatus ainesse
+  * API
   * Github
   * Nodejs
   * NPM
@@ -36,19 +37,19 @@ Hinne moodustub üliõpilase poolt loodud projekti baasil:
   * JSON
   * Projekti tutvustus
   * Koodi kirjutamine
-1. loeng
+2. loeng
   * API struktuur
   * Moodulid
   * Controller
   * Service
-1. loeng
+3. loeng
   * Middleware
   * Autentimine, autoriseerimine
   * JSON Web Token
   * Bcrypt
-1. loeng
+4. loeng
   * Andmebaasiga liidestamine
-1. loeng
+5. loeng
   * Testimine
-1. loeng
+6. loeng
   * Eksam, projektide kaitsmine
