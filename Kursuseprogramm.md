@@ -18,38 +18,38 @@ Iseseisvateks töödeks on oma projekti arendamine kursuse jooksul
 Hinne moodustub üliõpilase poolt loodud projekti baasil:
 50% moodustab projekti kaitsmine
 50% erinevate kriteeriumite täitmine (Kogu kood algusest peale githubis, programmi struktuur, autentimise ja autoriseerimise olemasolu, koodi testitavus jne)
-„A” - suurepärane 91-100%
-„B” - väga hea 81- 90%
-„C” - hea 71- 80%
-„D” - rahuldav 61-70%
-„E” - kasin 51- 60%
-„F” - puudulik 0 – 50%
+* „A” - suurepärane 91-100%
+* „B” - väga hea 81- 90%
+* „C” - hea 71- 80%
+* „D” - rahuldav 61-70%
+* „E” - kasin 51- 60%
+* „F” - puudulik 0 – 50%
 
 # Loengute sisu
 1. loeng
-  * Sissejuhatus ainesse
-  * API
-  * Github
-  * Nodejs
-  * NPM
-  * Express
-  * Postman
-  * JSON
-  * Projekti tutvustus
-  * Koodi kirjutamine
+* Sissejuhatus ainesse
+* API
+* Github
+* Nodejs
+* NPM
+* Express
+* Postman
+* JSON
+* Projekti tutvustus
+* Koodi kirjutamine
 2. loeng
-  * API struktuur
-  * Moodulid
-  * Controller
-  * Service
+* API struktuur
+* Moodulid
+* Controller
+* Service
 3. loeng
-  * Middleware
-  * Autentimine, autoriseerimine
-  * JSON Web Token
-  * Bcrypt
+* Middleware
+* Autentimine, autoriseerimine
+* JSON Web Token
+* Bcrypt
 4. loeng
-  * Andmebaasiga liidestamine
+* Andmebaasiga liidestamine
 5. loeng
-  * Testimine
+* Testimine
 6. loeng
-  * Eksam, projektide kaitsmine
+* Eksam, projektide kaitsmine
