@@ -1,0 +1,1 @@
+Artikkel bcrypti kohta: https://auth0.com/blog/hashing-in-action-understanding-bcrypt/
